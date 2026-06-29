@@ -1,0 +1,7 @@
+interface:
+  display_name: "Chinese Plan Mode"
+  short_description: "Make final Plan Mode proposed plans Chinese."
+  default_prompt: "Use $chinese-plan-mode to write the final Plan Mode proposed_plan in Chinese."
+
+policy:
+  allow_implicit_invocation: true
